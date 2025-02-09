@@ -7,16 +7,16 @@ import PixelartIcon, { pixelartIcons } from './PixelartIcon'
 export const DiscordButton = () => {
   const links: DropdownButtonItem[] = [
     {
-      text: 'Support Official Server (mcraft.fun)',
-      clickHandler: () => openURL('https://discord.gg/xzGRhxtRUt')
+      text: 'ヘルプセンター',
+      clickHandler: () => openURL('https://heavenvm.tawk.help/category/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%A9')
     },
     {
-      text: 'Community Server (PrismarineJS)',
-      clickHandler: () => openURL('https://discord.gg/4Ucm684Fq3')
+      text: 'ページがありません',
+      clickHandler: () => openURL('https://yahoo.co.jp')
     }
   ]
 
-  return <DropdownButton text="Discord" links={links} />
+  return <DropdownButton text="ヘルプセンター" links={links} />
 }
 
 export type DropdownButtonItem = {
