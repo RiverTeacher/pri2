@@ -95,36 +95,7 @@ export default ({
           Connect to server
         </ButtonWithTooltip>
         <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-          <ButtonWithTooltip
-            style={{ width: 150 }}
-            {...singleplayerLongPress}
-            data-test-id='singleplayer-button'
-            initialTooltip={{
-              content: 'Create worlds and play offline',
-              placement: 'left',
-              offset: -40
-            }}
-          >
-            Singleplayer
-          </ButtonWithTooltip>
-
-          <ButtonWithTooltip
-            disabled={!mapsProvider}
-            // className={styles['maps-provider']}
-            icon={pixelartIcons.map}
-            initialTooltip={{ content: 'Explore maps to play from provider!', placement: 'top-start' }}
-            onClick={() => mapsProvider && openURL(httpsRegex.test(mapsProvider) ? mapsProvider : 'https://' + mapsProvider, false)}
-          />
-
-          <ButtonWithTooltip
-            data-test-id='select-file-folder'
-            icon={pixelartIcons.folder}
-            onClick={openFileAction}
-            initialTooltip={{
-              content: 'Load any Java world save' + (haveDirectoryPicker() ? '' : ' (zip)!'),
-              placement: 'bottom-start',
-            }}
-          />
+          
         </div>
         <Button
           onClick={optionsAction}
